@@ -336,7 +336,6 @@
 
 ▪ Matchday 21
   Wed Jul 29
-           Chapecoense AF          v CR Vasco da Gama         [postponed]
     19:30  SC Internacional        v CR Flamengo              1-1 (1-0)
            Mirassol FC             v Clube do Remo            2-1 (1-1)
     21:30  Fluminense FC           v EC Bahia                 0-0
@@ -469,149 +468,184 @@
 
 ▪ Matchday 21
   Fri Oct 2
-    20:00  São Paulo FC            v Santos FC
+    20:00  São Paulo FC            v Santos FC                1-2
   Sat Oct 3
-    18:30  CA Mineiro              v RB Bragantino
+    18:30  CA Mineiro              v RB Bragantino            1-0
 
 
 ▪ Matchday 29
   Wed Oct 7
-    19:30  RB Bragantino           v Mirassol FC
-           SC Internacional        v SC Corinthians Paulista
-           Clube do Remo           v Grêmio FBPA
-    20:00  EC Vitória              v Chapecoense AF
-    20:30  Botafogo FR             v CR Vasco da Gama
-    21:30  Cruzeiro EC             v São Paulo FC
+    19:30  RB Bragantino           v Mirassol FC              1-1
+           SC Internacional        v SC Corinthians Paulista  2-1
+           Clube do Remo           v Grêmio FBPA              1-1
+    20:00  EC Vitória              v Chapecoense AF           4-0
+    20:30  Botafogo FR             v CR Vasco da Gama         1-2
+    21:30  Cruzeiro EC             v São Paulo FC             2-0
   Thu Oct 8
-    19:30  Santos FC               v CR Flamengo
-    20:00  CA Paranaense           v CA Mineiro
-    21:30  Fluminense FC           v Coritiba FBC
-           SE Palmeiras            v EC Bahia
+    19:30  Santos FC               v CR Flamengo              2-2
+    20:00  CA Paranaense           v CA Mineiro               2-2
+    21:30  Fluminense FC           v Coritiba FBC             4-0
+           SE Palmeiras            v EC Bahia                 1-0
 
 
 ▪ Matchday 30
   Sat Oct 10
-    17:00  CR Vasco da Gama        v Clube do Remo
-    21:00  São Paulo FC            v EC Vitória
+    18:00  CR Vasco da Gama        v Clube do Remo            0-0
+    21:00  São Paulo FC            v EC Vitória               2-1
   Sun Oct 11
-    16:00  CA Mineiro              v Santos FC
-    17:30  CR Flamengo             v Fluminense FC
-           Grêmio FBPA             v SC Internacional
-           SE Palmeiras            v SC Corinthians Paulista
-    19:30  EC Bahia                v Mirassol FC
-           Coritiba FBC            v Botafogo FR
+    16:00  CA Mineiro              v Santos FC                2-1
+    17:30  CR Flamengo             v Fluminense FC            1-0
+           Grêmio FBPA             v SC Internacional         1-1
+           SE Palmeiras            v SC Corinthians Paulista  4-1
+    19:30  EC Bahia                v Mirassol FC              1-0
   Mon Oct 12
-    19:30  Chapecoense AF          v CA Paranaense
-    21:00  RB Bragantino           v Cruzeiro EC
+    16:00  Coritiba FBC            v Botafogo FR              1-1
+    19:30  Chapecoense AF          v CA Paranaense            1-4
+    21:00  RB Bragantino           v Cruzeiro EC              4-2
 
 
 ▪ Matchday 31
+  Fri Oct 16
+    20:00  Mirassol FC             v SC Internacional         2-0
   Sat Oct 17
-           CA Paranaense           v SE Palmeiras
-           CA Mineiro              v Coritiba FBC
-           EC Bahia                v CR Flamengo
-           Botafogo FR             v Chapecoense AF
-           SC Corinthians Paulista v EC Vitória
-           Fluminense FC           v Santos FC
-           Grêmio FBPA             v Cruzeiro EC
-           Mirassol FC             v SC Internacional
-           Clube do Remo           v RB Bragantino
-           São Paulo FC            v CR Vasco da Gama
+    18:00  Botafogo FR             v Chapecoense AF           1-0
+    18:30  CA Mineiro              v Coritiba FBC             1-0
+    19:30  CA Paranaense           v SE Palmeiras             0-2
+    21:00  São Paulo FC            v CR Vasco da Gama         1-0
+  Sun Oct 18
+    16:00  Fluminense FC           v Santos FC                1-2
+           Grêmio FBPA             v Cruzeiro EC              2-4
+    18:30  EC Bahia                v CR Flamengo              0-3
+    19:30  Clube do Remo           v RB Bragantino            1-1
+  Mon Oct 19
+    20:00  SC Corinthians Paulista v EC Vitória               1-1
 
 
 ▪ Matchday 32
+  Fri Oct 23
+    20:00  Cruzeiro EC             v Clube do Remo            1-0
   Sat Oct 24
-           Chapecoense AF          v Fluminense FC
-           Coritiba FBC            v Grêmio FBPA
-           Cruzeiro EC             v Clube do Remo
-           CR Flamengo             v CA Mineiro
-           SC Internacional        v Botafogo FR
-           Mirassol FC             v São Paulo FC
-           SE Palmeiras            v RB Bragantino
-           Santos FC               v EC Bahia
-           CR Vasco da Gama        v SC Corinthians Paulista
-           EC Vitória              v CA Paranaense
+    16:30  SC Internacional        v Botafogo FR              3-0
+           Mirassol FC             v São Paulo FC             1-1
+           EC Vitória              v CA Paranaense            1-1
+    18:30  SE Palmeiras            v RB Bragantino            2-0
+           CR Vasco da Gama        v SC Corinthians Paulista  3-2
+    19:30  Chapecoense AF          v Fluminense FC            2-1
+    21:00  Santos FC               v EC Bahia                 1-1
+  Mon Oct 26
+    19:30  Coritiba FBC            v Grêmio FBPA              0-1
+    20:00  CR Flamengo             v CA Mineiro               3-2
 
 
 ▪ Matchday 33
   Wed Oct 28
-           CA Mineiro              v Cruzeiro EC
-           EC Bahia                v São Paulo FC
-           RB Bragantino           v Chapecoense AF
-           SC Corinthians Paulista v Mirassol FC
-           Coritiba FBC            v EC Vitória
-           Fluminense FC           v SC Internacional
-           Grêmio FBPA             v CA Paranaense
-           Clube do Remo           v Botafogo FR
-           Santos FC               v SE Palmeiras
-           CR Vasco da Gama        v CR Flamengo
+    19:30  RB Bragantino           v Chapecoense AF           3-0
+           Fluminense FC           v SC Internacional         2-1
+           Santos FC               v SE Palmeiras             0-0
+    21:30  EC Bahia                v São Paulo FC             3-2
+           Clube do Remo           v Botafogo FR              2-1
+  Thu Oct 29
+    19:30  CA Mineiro              v Cruzeiro EC              0-1
+    20:00  CR Vasco da Gama        v CR Flamengo              1-4
+    21:30  Grêmio FBPA             v CA Paranaense            2-0
+  Fri Oct 30
+    20:00  SC Corinthians Paulista v Mirassol FC              2-0
+  Sat Oct 31
+    16:00  Coritiba FBC            v EC Vitória               2-0
 
 
 ▪ Matchday 34
+  Mon Nov 2
+    20:00  RB Bragantino           v Santos FC                2-1
+  Tue Nov 3
+    19:30  Chapecoense AF          v Mirassol FC              1-2
+    21:30  SC Internacional        v Coritiba FBC             1-0
   Wed Nov 4
-           CA Paranaense           v CR Vasco da Gama
-           Botafogo FR             v CA Mineiro
-           RB Bragantino           v Santos FC
-           Chapecoense AF          v Mirassol FC
-           Cruzeiro EC             v EC Bahia
-           CR Flamengo             v Grêmio FBPA
-           SC Internacional        v Coritiba FBC
-           SE Palmeiras            v Clube do Remo
-           São Paulo FC            v SC Corinthians Paulista
-           EC Vitória              v Fluminense FC
+    19:30  CA Paranaense           v CR Vasco da Gama         1-3
+           CR Flamengo             v Grêmio FBPA              3-1
+    21:30  Botafogo FR             v CA Mineiro               1-0
+           São Paulo FC            v SC Corinthians Paulista  0-0
+  Thu Nov 5
+    19:30  SE Palmeiras            v Clube do Remo            6-1
+    21:30  Cruzeiro EC             v EC Bahia                 3-2
+  Fri Nov 6
+    20:00  EC Vitória              v Fluminense FC            0-3
+
+
+▪ Matchday 35
+  Sat Nov 14
+    18:30  Mirassol FC             v CA Mineiro               0-0
+
+
+▪ Matchday 21
+  Sat Nov 14
+    20:30  Chapecoense AF          v CR Vasco da Gama         0-2
 
 
 ▪ Matchday 35
   Wed Nov 18
-           SC Corinthians Paulista v Botafogo FR
-           Coritiba FBC            v Santos FC
-           Cruzeiro EC             v SE Palmeiras
-           CR Flamengo             v CA Paranaense
-           Grêmio FBPA             v EC Bahia
-           Mirassol FC             v CA Mineiro
-           Clube do Remo           v Chapecoense AF
-           São Paulo FC            v Fluminense FC
-           CR Vasco da Gama        v SC Internacional
-           EC Vitória              v RB Bragantino
+    19:30  Coritiba FBC            v Santos FC                0-1
+    20:00  Clube do Remo           v Chapecoense AF           2-0
+    20:30  Cruzeiro EC             v SE Palmeiras             2-1
+           CR Flamengo             v CA Paranaense            2-1
+    21:30  SC Corinthians Paulista v Botafogo FR              4-0
+           Grêmio FBPA             v EC Bahia                 0-0
+  Thu Nov 19
+    19:30  CR Vasco da Gama        v SC Internacional         2-1
+           EC Vitória              v RB Bragantino            2-1
+    21:30  São Paulo FC            v Fluminense FC            0-1
 
 
 ▪ Matchday 36
   Sat Nov 21
-           CA Paranaense           v Clube do Remo
-           CA Mineiro              v SC Corinthians Paulista
-           EC Bahia                v Coritiba FBC
-           Botafogo FR             v São Paulo FC
-           RB Bragantino           v CR Vasco da Gama
-           Chapecoense AF          v Cruzeiro EC
-           Fluminense FC           v Mirassol FC
-           SC Internacional        v EC Vitória
-           SE Palmeiras            v CR Flamengo
-           Santos FC               v Grêmio FBPA
+    16:30  SE Palmeiras            v CR Flamengo              1-1
+    17:30  EC Bahia                v Coritiba FBC             0-1
+    21:00  Chapecoense AF          v Cruzeiro EC              1-2
+  Sun Nov 22
+    16:00  CA Paranaense           v Clube do Remo            4-2
+    18:30  Fluminense FC           v Mirassol FC              1-0
+    19:30  RB Bragantino           v CR Vasco da Gama         1-0
+  Mon Nov 23
+    19:30  SC Internacional        v EC Vitória               2-5
+    20:00  Botafogo FR             v São Paulo FC             1-1
+    21:00  Santos FC               v Grêmio FBPA              0-2
 
 
 ▪ Matchday 37
+  Tue Nov 24
+    18:00  Chapecoense AF          v SE Palmeiras             3-0
+
+
+▪ Matchday 36
+  Wed Nov 25
+    20:00  CA Mineiro              v SC Corinthians Paulista  1-1
+
+
+▪ Matchday 37
+  Thu Nov 26
+    20:00  São Paulo FC            v Clube do Remo            3-1
+  Fri Nov 27
+    20:00  Fluminense FC           v Cruzeiro EC              0-1
   Sat Nov 28
-           CA Mineiro              v CR Vasco da Gama
-           Botafogo FR             v EC Bahia
-           Chapecoense AF          v SE Palmeiras
-           SC Corinthians Paulista v Grêmio FBPA
-           Coritiba FBC            v CR Flamengo
-           Fluminense FC           v Cruzeiro EC
-           SC Internacional        v RB Bragantino
-           Mirassol FC             v CA Paranaense
-           São Paulo FC            v Clube do Remo
-           EC Vitória              v Santos FC
+    21:00  Botafogo FR             v EC Bahia                 1-2
+  Sun Nov 29
+    16:00  Coritiba FBC            v CR Flamengo              2-2
+           EC Vitória              v Santos FC                2-3
+    18:30  SC Corinthians Paulista v Grêmio FBPA              3-1
+           SC Internacional        v RB Bragantino            1-0
+           Mirassol FC             v CA Paranaense            3-0
+    19:30  CA Mineiro              v CR Vasco da Gama         0-2
 
 
 ▪ Matchday 38
   Wed Dec 2
-           CA Paranaense           v São Paulo FC
-           EC Bahia                v CA Mineiro
-           RB Bragantino           v Fluminense FC
-           Cruzeiro EC             v SC Internacional
-           CR Flamengo             v Chapecoense AF
-           Grêmio FBPA             v Mirassol FC
-           SE Palmeiras            v Coritiba FBC
-           Clube do Remo           v SC Corinthians Paulista
-           Santos FC               v Botafogo FR
-           CR Vasco da Gama        v EC Vitória
+    21:30  CA Paranaense           v São Paulo FC             1-1
+           EC Bahia                v CA Mineiro               2-1
+           RB Bragantino           v Fluminense FC            2-1
+           Cruzeiro EC             v SC Internacional         3-2
+           CR Flamengo             v Chapecoense AF           0-0
+           Grêmio FBPA             v Mirassol FC              1-0
+           SE Palmeiras            v Coritiba FBC             1-1
+           Clube do Remo           v SC Corinthians Paulista  0-3
+           Santos FC               v Botafogo FR              4-0
+           CR Vasco da Gama        v EC Vitória               3-0
